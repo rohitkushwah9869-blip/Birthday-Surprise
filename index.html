@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sis ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;
+  background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+  color:#351b25;min-height:100vh;overflow-x:hidden;
+}
+.screen{
+  min-height:100vh;display:none;align-items:center;justify-content:center;
+  padding:24px;text-align:center;
+}
+.screen.active{display:flex}
+.card{
+  width:min(430px,100%);background:rgba(255,255,255,.92);
+  border-radius:28px;padding:30px 22px;box-shadow:0 18px 50px rgba(70,20,40,.18);
+}
+h1{font-size:2.1rem;margin:10px 0}
+h2{font-size:1.7rem}
+p{line-height:1.6;font-size:1.05rem}
+button{
+  border:0;border-radius:999px;padding:14px 24px;margin:8px;
+  font-size:1rem;font-weight:700;background:#ff4f81;color:white;
+  box-shadow:0 8px 18px rgba(255,79,129,.3);cursor:pointer;
+}
+button.alt{background:#fff;color:#ff4f81;border:2px solid #ff4f81}
+.emoji{font-size:4rem;animation:float 2s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.photo{
+  width:100%;height:230px;object-fit:cover;border-radius:20px;
+  margin:12px 0;background:#ffd6df;
+}
+.memories{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.memory{
+  background:#fff0f4;border-radius:18px;padding:14px;font-size:.95rem;
+}
+.gift{
+  font-size:5rem;cursor:pointer;display:inline-block;animation:bounce 1.2s infinite;
+}
+@keyframes bounce{50%{transform:scale(1.1)}}
+.hidden{display:none}
+.letter{
+  text-align:left;background:#fff8fa;padding:20px;border-radius:20px;
+  border-left:5px solid #ff4f81;
+}
+.options button{display:block;width:100%;margin:10px 0}
+#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.conf{
+  position:absolute;top:-20px;font-size:22px;animation:fall 3s linear forwards;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.small{font-size:.85rem;opacity:.7}
+</style>
+</head>
+<body>
+
+<div id="confetti"></div>
+
+<section class="screen active" id="s1">
+  <div class="card">
+    <div class="emoji">🎁</div>
+    <h1>Oye Sister! 👀</h1>
+    <p>Ye koi normal birthday message nahi hai...</p>
+    <p><b>Ready for a little surprise?</b></p>
+    <button onclick="next(2)">Open Surprise ✨</button>
+  </div>
+</section>
+
+<section class="screen" id="s2">
+  <div class="card">
+    <div class="gift" onclick="next(3)">🎁</div>
+    <h2>Tap the gift 👆</h2>
+    <p class="small">Seriously... tap it 😌</p>
+  </div>
+</section>
+
+<section class="screen" id="s3">
+  <div class="card">
+    <h1>Happy Birthday, Sis! 🎂❤️</h1>
+    <p>Tu meri sister hai, isliye tolerate karna padta hai... 😂</p>
+    <p>But honestly, life tere bina thodi boring hoti.</p>
+    <button onclick="next(4)">Our Memories 📸</button>
+  </div>
+</section>
+
+<section class="screen" id="s4">
+  <div class="card">
+    <h2>Little Memory Corner 📸</h2>
+    <!-- Apni photo ka naam "sis-photo.jpg" rakh kar isi folder me daal dena -->
+    <img class="photo" src="sis-photo.jpg" alt="Our memory"
+         onerror="this.style.display='none'">
+    <div class="memories">
+      <div class="memory">😂 Best partner in bakchodi</div>
+      <div class="memory">🤝 Permanent support system</div>
+      <div class="memory">😤 Professional irritator</div>
+      <div class="memory">❤️ But always special</div>
+    </div>
+    <button onclick="next(5)">One Last Thing 💌</button>
+  </div>
+</section>
+
+<section class="screen" id="s5">
+  <div class="card">
+    <h2>A Small Letter For You 💌</h2>
+    <div class="letter">
+      <b>Dear Sis, ❤️</b><br><br>
+      Today isn't just about wishing you a Happy Birthday. It's also about
+      reminding you how special and inspiring you are.
+      <br><br>
+      I've always admired the way you take your studies, your goals, and your
+      responsibilities seriously. The dedication you put into everything you do,
+      the way you keep pushing yourself to become better, and the way you continue
+      to stay humble despite all your achievements—that's something really special
+      about you.
+      <br><br>
+      Being a topper is great, but what makes me more proud is the person behind
+      those marks: <b>a hardworking, kind, focused, and genuinely good human being.</b> ❤️
+      <br><br>
+      I hope you never doubt yourself, even when things get difficult. There will
+      always be bigger goals to achieve and new challenges to face, but I know you
+      have the strength and determination to handle them.
+      <br><br>
+      May you achieve every dream you've been working for. May your hard work turn
+      into success, your efforts into achievements, and your journey into something
+      you'll always be proud of.
+      <br><br>
+      And no matter how successful you become, just remember one thing—
+      <br><br>
+      <b>I'll always be that annoying brother who is secretly very proud of you. 😂❤️</b>
+      <br><br>
+      Keep studying, keep growing, keep smiling, and most importantly,
+      <b>keep being you. ✨</b>
+      <br><br>
+      <b>Happy Birthday, Sis! 🎂🎉</b>
+      <br><br>
+      May this year bring you more success, happiness, confidence, and beautiful
+      memories than ever before.
+      <br><br>
+      <b>Proud of you. Always. ❤️</b>
+      <br><br>
+      — Your Brother 🫶
+    </div>
+    <button onclick="next(6)">Choose Your Gift 🎁</button>
+  </div>
+</section>
+
+<section class="screen" id="s6">
+  <div class="card">
+    <h2>Okay, birthday girl... 👑</h2>
+    <p>Choose your gift:</p>
+    <div class="options">
+      <button onclick="gift('🍫 Chocolate unlocked!')">🍫 Chocolate</button>
+      <button onclick="gift('🍕 Pizza/Dinner is officially pending!')">🍕 Dinner</button>
+      <button onclick="gift('💰 Fine... birthday money incoming 😂')">💰 Birthday Money</button>
+      <button onclick="gift('🫂 Unlimited Hug — valid forever ❤️')">🫂 Unlimited Hug</button>
+    </div>
+    <p id="giftResult"></p>
+    <button onclick="next(7)">Cut The Cake 🎂</button>
+  </div>
+</section>
+
+<section class="screen" id="s7">
+  <div class="card">
+    <div class="emoji">🎂</div>
+    <h1>Make a Wish! ✨</h1>
+    <p>3... 2... 1...</p>
+    <button onclick="celebrate()">CUT THE CAKE 🔪🎂</button>
+    <div id="final" class="hidden">
+      <h1>🎉 HAPPY BIRTHDAY SIS! 🎉</h1>
+      <p>May your life be full of happiness, success, crazy adventures and lots of cake. ❤️</p>
+      <p><b>Love you, Sis! 🫶</b></p>
+    </div>
+  </div>
+</section>
+
+<script>
+function next(n){
+  document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));
+  document.getElementById('s'+n).classList.add('active');
+  window.scrollTo(0,0);
+}
+function gift(msg){
+  document.getElementById('giftResult').innerHTML='<b>'+msg+'</b>';
+}
+function celebrate(){
+  document.getElementById('final').classList.remove('hidden');
+  for(let i=0;i<70;i++){
+    const c=document.createElement('div');
+    c.className='conf';
+    c.textContent=['🎉','❤️','✨','🎈','🎂'][Math.floor(Math.random()*5)];
+    c.style.left=Math.random()*100+'vw';
+    c.style.animationDelay=Math.random()*1.5+'s';
+    document.getElementById('confetti').appendChild(c);
+  }
+}
+</script>
+</body>
+</html>
